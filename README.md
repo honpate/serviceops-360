@@ -230,3 +230,34 @@ Honey Patel
 Data Analyst Portfolio Project
 
 ServiceOps 360
+
+
+## 15. Dashboard Screenshots
+
+### Executive Dashboard
+
+![Executive Dashboard](docs/screenshots/01_executive_dashboard.png)
+
+### Hourly Service Request Demand
+
+![Hourly Demand](docs/screenshots/02_hourly_demand.png)
+
+### Agency Performance Scorecard
+
+![Agency Scorecard](docs/screenshots/03_agency_scorecard.png)
+
+### Closure Duration Performance
+
+![Closure Performance](docs/screenshots/04_closure_performance.png)
+
+### Historical Backlog Analysis
+
+![Backlog Analysis](docs/screenshots/05_backlog_analysis.png)
+
+### Backlog Age Distribution
+
+![Backlog Age](docs/screenshots/06_backlog_age.png)
+
+### Detailed Operational Performance
+
+![Detailed Performance](docs/screenshots/07_detailed_performance.png)
