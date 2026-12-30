@@ -1,0 +1,44 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing cache
+.pytest_cache/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Generated reports and charts
+outputs/reports/
+outputs/charts/
+
+# Database files
+*.duckdb
+*.duckdb.wal
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
